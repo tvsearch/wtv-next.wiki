@@ -109,3 +109,19 @@ name:
   湖南爱晚: 湖南爱晚HD#湖南爱晚hd#湖南爱晚高清#湖南爱晚超清#湖南爱晚标清#湖南公共#湖南公共HD#湖南公共hd#湖南公共高清#湖南公共超清#湖南公共标清#湖南爱晚
   湖南娱乐: 湖南娱乐hd#湖南娱乐HD#湖南娱乐高清#湖南娱乐超清#湖南娱乐标清
 ```
+
+# 客户端配置教程
+
+## 点击超级配置
+
+![image](https://github.com/user-attachments/assets/b2557a8d-e13b-4255-9f8e-3c62b81c5417)
+
+## 开启搜一搜，输入服务器地址。（不要加最后的斜杠）
+
+![image](https://github.com/user-attachments/assets/07cd3060-21f3-4784-bfb4-63beef5eefe2)
+
+点击验证之后，提示验证成功，左侧出现超级电台和规则引擎两个模块。
+
+![image](https://github.com/user-attachments/assets/62fac006-fe86-448f-b65c-a895ae019036)
+
+> 规则引擎密码在服务器端配置文件（etc/tv.yaml）当中修改，自动生成的链接地址为。 `服务器地址` + `/v1/w/` + `您配置的 PlusKey`
