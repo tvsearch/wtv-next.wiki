@@ -125,3 +125,43 @@ name:
 ![image](https://github.com/user-attachments/assets/62fac006-fe86-448f-b65c-a895ae019036)
 
 > 规则引擎密码在服务器端配置文件（etc/tv.yaml）当中修改，自动生成的链接地址为。 `服务器地址` + `/v1/w/` + `您配置的 PlusKey`
+
+# 超级网关部署教程（宝塔篇）
+
+## 创建一个mysql数据库
+
+![image](https://github.com/user-attachments/assets/2bdd2dd4-fdeb-43f1-8a31-c24f7fc452ad)
+
+## 随意找个文件夹放置程序
+
+![image](https://github.com/user-attachments/assets/8bdce774-a7b7-40ca-84bb-63968cee1ca7)
+
+## 同目录上创建 `etc` 文件夹
+
+同时在etc 文件夹下创建`tv.yaml`文件
+
+写入如下内容：
+
+```
+Name: tv
+Host: 0.0.0.0
+Port: 7003
+Timeout: 100000
+# 修改配置需要程序验证服务器，才能生效
+Password: "123456" # 主要用于规则引擎修改
+PlusKey: "nbplus" # 主要用于播放链接生成，
+
+TvPoolRpcConf:
+  Timeout: 50000
+  Endpoints:
+    - 82.156.157.83:7004
+
+DB:
+  DataSource: wtv:BcfmYDSaPDW2eKTK@tcp(127.0.0.1:3306)/wtv?charset=utf8mb4&parseTime=true&loc=Asia%2FShanghai
+
+# 屏蔽网址
+HealthyFilter:
+  - "xxx1.com"
+  - "xxx2.com"
+```
+
