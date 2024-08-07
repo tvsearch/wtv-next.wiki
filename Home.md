@@ -132,6 +132,54 @@ name:
 
 ![image](https://github.com/user-attachments/assets/2bdd2dd4-fdeb-43f1-8a31-c24f7fc452ad)
 
+在自己的电脑上创建一个`xxx.sql`的文件，写入以下内容并保存
+
+```
+/*
+ Navicat Premium Data Transfer
+
+ Source Server         : 127.0.0.1
+ Source Server Type    : MySQL
+ Source Server Version : 50726
+ Source Host           : 127.0.0.1:3306
+ Source Schema         : wtv
+
+ Target Server Type    : MySQL
+ Target Server Version : 50726
+ File Encoding         : 65001
+
+ Date: 03/08/2024 11:07:46
+*/
+
+SET NAMES utf8mb4;
+SET FOREIGN_KEY_CHECKS = 0;
+
+-- ----------------------------
+-- Table structure for tvs_copy1
+-- ----------------------------
+DROP TABLE IF EXISTS `tvs`;
+CREATE TABLE `tvs_copy1`  (
+  `id` int(11) NOT NULL AUTO_INCREMENT,
+  `name` varchar(180) CHARACTER SET utf8 COLLATE utf8_general_ci NULL DEFAULT NULL,
+  `url` varchar(255) CHARACTER SET utf8 COLLATE utf8_general_ci NULL DEFAULT NULL,
+  `address` varchar(50) CHARACTER SET utf8 COLLATE utf8_general_ci NULL DEFAULT NULL COMMENT 'IP所属地址',
+  `update_time` datetime(0) NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP(0) COMMENT '更新时间',
+  `fail_count` int(255) NOT NULL DEFAULT 0 COMMENT '检测失败次数统计，如果失败次数大于100，表示是失效的源',
+  PRIMARY KEY (`id`) USING BTREE,
+  UNIQUE INDEX `url_uuid`(`url`) USING BTREE,
+  INDEX `address_uni`(`address`) USING BTREE COMMENT '地址栏索引'
+) ENGINE = InnoDB AUTO_INCREMENT = 41433722 CHARACTER SET = utf8 COLLATE = utf8_general_ci ROW_FORMAT = Dynamic;
+
+SET FOREIGN_KEY_CHECKS = 1;
+```
+
+点击导入，选择`xxx.sql` 文件。
+
+![image](https://github.com/user-attachments/assets/d9b6b3bf-9ee4-40af-9b34-e9e7f755df59)
+
+![image](https://github.com/user-attachments/assets/b50e276c-8004-483b-b3c0-bfa9a89eeaf2)
+
+
 ## 随意找个文件夹放置程序
 
 ![image](https://github.com/user-attachments/assets/8bdce774-a7b7-40ca-84bb-63968cee1ca7)
@@ -149,19 +197,22 @@ Port: 7003
 Timeout: 100000
 # 修改配置需要程序验证服务器，才能生效
 Password: "123456" # 主要用于规则引擎修改
-PlusKey: "nbplus" # 主要用于播放链接生成，
+PlusKey: "nbplus" # 主要用于播放链接生成
 
-TvPoolRpcConf:
-  Timeout: 50000
-  Endpoints:
-    - 82.156.157.83:7004
-
+# 修改为自己的数据库，替换下面汉字部分
 DB:
-  DataSource: wtv:BcfmYDSaPDW2eKTK@tcp(127.0.0.1:3306)/wtv?charset=utf8mb4&parseTime=true&loc=Asia%2FShanghai
+  DataSource: 用户名:密码@tcp(127.0.0.1:3306)/数据库名?charset=utf8mb4&parseTime=true&loc=Asia%2FShanghai
 
 # 屏蔽网址
 HealthyFilter:
   - "xxx1.com"
   - "xxx2.com"
 ```
+
+## 部署程序
+
+![image](https://github.com/user-attachments/assets/9c450757-8c19-49af-ae3e-5963b2e11be8)
+
+![image](https://github.com/user-attachments/assets/11a8873c-344a-4270-ae96-8fb4aaa222c9)
+
 
