@@ -155,10 +155,10 @@ SET NAMES utf8mb4;
 SET FOREIGN_KEY_CHECKS = 0;
 
 -- ----------------------------
--- Table structure for tvs_copy1
+-- Table structure for tvs
 -- ----------------------------
 DROP TABLE IF EXISTS `tvs`;
-CREATE TABLE `tvs_copy1`  (
+CREATE TABLE `tvs`  (
   `id` int(11) NOT NULL AUTO_INCREMENT,
   `name` varchar(180) CHARACTER SET utf8 COLLATE utf8_general_ci NULL DEFAULT NULL,
   `url` varchar(255) CHARACTER SET utf8 COLLATE utf8_general_ci NULL DEFAULT NULL,
