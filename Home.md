@@ -192,7 +192,7 @@ SET FOREIGN_KEY_CHECKS = 1;
 
 ## 同目录上创建 `etc` 文件夹
 
-同时在etc 文件夹下创建`tv.yaml`文件
+同时在etc 文件夹下创建`tv.yaml`文件和`rule.yaml`文件
 
 写入如下内容：
 
@@ -215,6 +215,8 @@ HealthyFilter:
   - "xxx2.com"
 ```
 
+`rule.yaml`文件写入规则引擎示例即可
+
 ## 部署程序
 
 ![image](https://github.com/user-attachments/assets/9c450757-8c19-49af-ae3e-5963b2e11be8)
@@ -233,7 +235,12 @@ HealthyFilter:
 
 ![image](https://github.com/user-attachments/assets/5c648fe7-b93f-4fb9-9dd8-c4a7f7a1fee0)
 
-
 ![image](https://github.com/user-attachments/assets/08f6b0f7-03cf-4ec4-b69d-21a2282db310)
 
+![image](https://github.com/user-attachments/assets/b2df0b59-9ed5-40c8-8ddf-11a6367210f2)
 
+点击刚才创建的数据库，导入sql文件。
+
+sql文件和etc配置，均参考宝塔篇 [戳这里](https://github.com/tvsearch/wtv-next/wiki#%E5%88%9B%E5%BB%BA%E4%B8%80%E4%B8%AAmysql%E6%95%B0%E6%8D%AE%E5%BA%93)
+
+配置完之后直接点击exe文件启动就行
