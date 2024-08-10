@@ -221,4 +221,19 @@ HealthyFilter:
 
 ![image](https://github.com/user-attachments/assets/11a8873c-344a-4270-ae96-8fb4aaa222c9)
 
+# windows 部署教程
+
+## 下载小皮
+
+下载小皮面板，戳这里[https://public.xp.cn/upgrades/phpStudy_64.zip](https://public.xp.cn/upgrades/phpStudy_64.zip)
+
+或者去官网下载 https://www.xp.cn/php-study
+
+## 创建数据库
+
+![image](https://github.com/user-attachments/assets/5c648fe7-b93f-4fb9-9dd8-c4a7f7a1fee0)
+
+
+![image](https://github.com/user-attachments/assets/08f6b0f7-03cf-4ec4-b69d-21a2282db310)
+
 
