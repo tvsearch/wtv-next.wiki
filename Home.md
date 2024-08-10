@@ -1,5 +1,9 @@
 Welcome to the wtv-next wiki!
 
+# 下载地址
+
+[https://github.com/tvsearch/wtv-next/releases](https://github.com/tvsearch/wtv-next/releases)
+
 # wtv-next 运行原理图
 
 ![image](https://github.com/user-attachments/assets/e4cd9950-5423-4c05-a60a-b5313c17ab87)
