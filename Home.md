@@ -1,9 +1,5 @@
 Welcome to the wtv-next wiki!
 
-# 下载地址
-
-[https://github.com/tvsearch/wtv-next/releases](https://github.com/tvsearch/wtv-next/releases)
-
 # wtv-next 运行原理图
 
 ![image](https://github.com/user-attachments/assets/e4cd9950-5423-4c05-a60a-b5313c17ab87)
@@ -134,7 +130,7 @@ name:
 
 # 超级网关部署教程（宝塔篇）
 
-## 创建一个mysql数据库
+## 创建一个mysql数据库（已废弃）
 
 ![image](https://github.com/user-attachments/assets/2bdd2dd4-fdeb-43f1-8a31-c24f7fc452ad)
 
@@ -231,7 +227,7 @@ HealthyFilter:
 
 或者去官网下载 https://www.xp.cn/php-study
 
-## 创建数据库
+## 创建数据库（已废弃）
 
 ![image](https://github.com/user-attachments/assets/5c648fe7-b93f-4fb9-9dd8-c4a7f7a1fee0)
 
