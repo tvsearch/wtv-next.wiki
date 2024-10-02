@@ -7,16 +7,14 @@ Welcome to the wtv-next wiki!
 # 规则引擎规则
 
 - group 表示分组，后边井号分割的名字表示，将来需要在电视上展示的名称
-- name 表示节目更正名称，冒号前面是将来需要在电视上展示的名称，井号部分是搜集来的源可能出现的名称。尽可能需要准确填写，也支持一定范围内的模糊匹配。例如：河北卫视，可以匹配到河北卫视HD、河北卫视超高清，等。
+- name 表示节目更正名称，冒号前面是将来需要在电视上展示的名称，井号部分是搜集来的源可能出现的名称。尽可能需要准确填写，也支持一定范围内的模糊匹配、完全支持正则表达式。例如：河北卫视，可以匹配到河北卫视HD、河北卫视超高清，等。
 
 示例如下，可根据具体要求修改
 
 ```
 group:
-  央视台: CCTV-1综合#CCTV-2财经#CCTV-3综艺#CCTV-4中文国际#CCTV-5体育#CCTV-6电影#CCTV-7国防军事#CCTV-8电视剧#CCTV-9纪录#CCTV-10科教#CCTV-11戏曲#CCTV-12社会与法#CCTV-13新闻#CCTV-14少儿#CCTV-15音乐#CCTV-16奥林匹克#CCTV-17农业农村#CCTV-4中文国际美洲#CCTV-4中文国际欧洲#CCTV-4K超高清#CCTV-8K超高清#CCTV-怀旧剧场#CCTV-第一剧场#CCTV-风云剧场#CCTV-风云音乐#CCTV-风云足球#CCTV-兵器科技#CCTV-世界地理#CCTV-女性时尚#CCTV-央视台球#CCTV-电视指南#CCTV-高尔夫网球#CCTV-央视文化精品#CCTV-央视文化精品#CCTV-卫生健康#CCTV-百姓健康#CCTV-发现之旅#CCTV-中学生#CCTV-中学生#CCTV-老故事
-  数字频道: CHC动作电影#CHC家庭影院#CHC高清电影
-  教育频道: CETV1#CETV2#CETV3#CETV4
-  卫视频道: 北京卫视#天津卫视#河北卫视#河南卫视#山东卫视#山东教育卫视#山西卫视#四川卫视#康巴卫视#重庆卫视#贵州卫视#云南卫视#江苏卫视#东方卫视#浙江卫视#江西卫视#安徽卫视#东南卫视#海峡卫视#厦门卫视#湖南卫视#湖北卫视#广东卫视#深圳卫视#大湾区卫视#广西卫视#黑龙江卫视#吉林卫视#延边卫视#辽宁卫视#内蒙古卫视#海南卫视#三沙卫视#陕西卫视#农林卫视#宁夏卫视#甘肃卫视#青海卫视#安多卫视#新疆卫视#兵团卫视#西藏卫视
+  央视频道: CCTV-1综合#CCTV-2财经#CCTV-3综艺#CCTV-4中文国际#CCTV-5体育#CCTV-6电影#CCTV-7国防军事#CCTV-8电视剧#CCTV-9纪录#CCTV-10科教#CCTV-11戏曲#CCTV-12社会与法#CCTV-13新闻#CCTV-14少儿#CCTV-15音乐#CCTV-16奥林匹克#CCTV-17农业农村#CCTV-4中文国际美洲#CCTV-4中文国际欧洲#CCTV-4K超高清#CCTV-8K超高清#CCTV-怀旧剧场#CCTV-第一剧场#CCTV-风云剧场#CCTV-风云音乐#CCTV-风云足球#CCTV-兵器科技#CCTV-世界地理#CCTV-女性时尚#CCTV-央视台球#CCTV-电视指南#CCTV-高尔夫网球#CCTV-央视文化精品#CCTV-央视文化精品#CCTV-卫生健康#CCTV-百姓健康#CCTV-发现之旅#CCTV-中学生#CCTV-中学生#CCTV-老故事
+  卫视频道: 北京卫视#天津卫视#河北卫视#河南卫视#山东卫视#山西卫视#四川卫视#康巴卫视#重庆卫视#贵州卫视#云南卫视#江苏卫视#东方卫视#浙江卫视#江西卫视#安徽卫视#东南卫视#海峡卫视#厦门卫视#湖南卫视#湖北卫视#广东卫视#深圳卫视#大湾区卫视#广西卫视#黑龙江卫视#吉林卫视#延边卫视#辽宁卫视#内蒙古卫视#海南卫视#三沙卫视#陕西卫视#农林卫视#宁夏卫视#甘肃卫视#青海卫视#安多卫视#新疆卫视#兵团卫视#西藏卫视
 name:
   CCTV-1综合: CCTV1#CCTV-1
   CCTV-2财经: CCTV2#CCTV-2
@@ -104,12 +102,6 @@ name:
   新疆卫视: 新疆卫视
   兵团卫视: 兵团卫视
   西藏卫视: 西藏卫视
-  湖南电影: 湖南电影
-  湖南爱晚: 湖南爱晚
-  湖南娱乐: 湖南娱乐
-  湖南电视剧: 湖南电视剧
-  梅州综合: 梅州-1#梅州综合#梅州1#梅州综合频道#梅州一套#梅州1高清#梅州-1高清
-  客家生活: 梅州-2#客家生活#梅州2#梅州客家#梅州二套公共频道#梅州二套#梅州客家生活#梅州2高清#梅州-2高清
 ```
 
 # 客户端配置教程
@@ -130,58 +122,6 @@ name:
 
 # 超级网关部署教程（宝塔篇）
 
-## 创建一个mysql数据库（已废弃）
-
-![image](https://github.com/user-attachments/assets/2bdd2dd4-fdeb-43f1-8a31-c24f7fc452ad)
-
-在自己的电脑上创建一个`xxx.sql`的文件，写入以下内容并保存
-
-```
-/*
- Navicat Premium Data Transfer
-
- Source Server         : 127.0.0.1
- Source Server Type    : MySQL
- Source Server Version : 50726
- Source Host           : 127.0.0.1:3306
- Source Schema         : wtv
-
- Target Server Type    : MySQL
- Target Server Version : 50726
- File Encoding         : 65001
-
- Date: 03/08/2024 11:07:46
-*/
-
-SET NAMES utf8mb4;
-SET FOREIGN_KEY_CHECKS = 0;
-
--- ----------------------------
--- Table structure for tvs
--- ----------------------------
-DROP TABLE IF EXISTS `tvs`;
-CREATE TABLE `tvs`  (
-  `id` int(11) NOT NULL AUTO_INCREMENT,
-  `name` varchar(180) CHARACTER SET utf8 COLLATE utf8_general_ci NULL DEFAULT NULL,
-  `url` varchar(255) CHARACTER SET utf8 COLLATE utf8_general_ci NULL DEFAULT NULL,
-  `address` varchar(50) CHARACTER SET utf8 COLLATE utf8_general_ci NULL DEFAULT NULL COMMENT 'IP所属地址',
-  `update_time` datetime(0) NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP(0) COMMENT '更新时间',
-  `fail_count` int(255) NOT NULL DEFAULT 0 COMMENT '检测失败次数统计，如果失败次数大于100，表示是失效的源',
-  PRIMARY KEY (`id`) USING BTREE,
-  UNIQUE INDEX `url_uuid`(`url`) USING BTREE,
-  INDEX `address_uni`(`address`) USING BTREE COMMENT '地址栏索引'
-) ENGINE = InnoDB AUTO_INCREMENT = 41433722 CHARACTER SET = utf8 COLLATE = utf8_general_ci ROW_FORMAT = Dynamic;
-
-SET FOREIGN_KEY_CHECKS = 1;
-```
-
-点击导入，选择`xxx.sql` 文件。
-
-![image](https://github.com/user-attachments/assets/d9b6b3bf-9ee4-40af-9b34-e9e7f755df59)
-
-![image](https://github.com/user-attachments/assets/b50e276c-8004-483b-b3c0-bfa9a89eeaf2)
-
-
 ## 随意找个文件夹放置程序
 
 ![image](https://github.com/user-attachments/assets/8bdce774-a7b7-40ca-84bb-63968cee1ca7)
@@ -200,15 +140,6 @@ Timeout: 100000
 # 修改配置需要程序验证服务器，才能生效
 Password: "123456" # 主要用于规则引擎修改
 PlusKey: "nbplus" # 主要用于播放链接生成
-
-# 修改为自己的数据库，替换下面汉字部分
-DB:
-  DataSource: 用户名:密码@tcp(127.0.0.1:3306)/数据库名?charset=utf8mb4&parseTime=true&loc=Asia%2FShanghai
-
-# 屏蔽网址
-HealthyFilter:
-  - "xxx1.com"
-  - "xxx2.com"
 ```
 
 `rule.yaml`文件写入规则引擎示例即可
@@ -218,28 +149,6 @@ HealthyFilter:
 ![image](https://github.com/user-attachments/assets/9c450757-8c19-49af-ae3e-5963b2e11be8)
 
 ![image](https://github.com/user-attachments/assets/11a8873c-344a-4270-ae96-8fb4aaa222c9)
-
-# windows 部署教程
-
-## 下载小皮
-
-下载小皮面板，戳这里[https://public.xp.cn/upgrades/phpStudy_64.zip](https://public.xp.cn/upgrades/phpStudy_64.zip)
-
-或者去官网下载 https://www.xp.cn/php-study
-
-## 创建数据库（已废弃）
-
-![image](https://github.com/user-attachments/assets/5c648fe7-b93f-4fb9-9dd8-c4a7f7a1fee0)
-
-![image](https://github.com/user-attachments/assets/08f6b0f7-03cf-4ec4-b69d-21a2282db310)
-
-![image](https://github.com/user-attachments/assets/b2df0b59-9ed5-40c8-8ddf-11a6367210f2)
-
-点击刚才创建的数据库，导入sql文件。
-
-sql文件和etc配置，均参考宝塔篇 [戳这里](https://github.com/tvsearch/wtv-next/wiki#%E5%88%9B%E5%BB%BA%E4%B8%80%E4%B8%AAmysql%E6%95%B0%E6%8D%AE%E5%BA%93)
-
-配置完之后直接点击exe文件启动就行
 
 # FAQ
 
