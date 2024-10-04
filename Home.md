@@ -6,7 +6,7 @@ Welcome to the wtv-next wiki!
 
 # 规则引擎介绍
 
-> 规则引擎是整个项目的核心，采用yaml格式编写。yaml学习点击-> [https://www.runoob.com/w3cnote/yaml-intro.html](https://www.runoob.com/w3cnote/yaml-intro.html)。
+> 规则引擎是整个项目的核心，采用yaml格式编写。yaml学习点击-> [](https://www.runoob.com/w3cnote/yaml-intro.html)。
 
 - group 表示分组，后边井号分割的名字表示，将来需要在电视上展示的名称
 - name 表示节目更正名称，冒号前面是将来需要在电视上展示的名称，井号部分是搜集来的源可能出现的名称。尽可能需要准确填写，也支持一定范围内的模糊匹配、完全支持正则表达式。例如：河北卫视，可以匹配到河北卫视HD、河北卫视超高清，等。
@@ -156,7 +156,7 @@ name:
 
 ## 目前节目链接支持哪些软件
 
-本程序只在DIYP进行了测试，更多软件后续兼容
+本程序只在DIYP、OK影视进行了测试
 
 ## 为什么我的源没有显示出来
 
