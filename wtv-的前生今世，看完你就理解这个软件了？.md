@@ -45,3 +45,21 @@
 
 ## 配合DIYP效果
 
+设置节目接口
+
+![image](https://github.com/user-attachments/assets/c490f526-c089-4775-a38a-8ffe5a95280b)
+
+设置EPG 接口
+
+![image](https://github.com/user-attachments/assets/0733991f-4a67-4218-b0fa-afb31e420284)
+
+展示
+
+![image](https://github.com/user-attachments/assets/049124c4-b695-4ecf-b012-d9bce6bddb46)
+
+![image](https://github.com/user-attachments/assets/3fe22af9-0f12-4a13-96e0-59e24fec1a17)
+
+## 配合TVBOX效果
+
+![image](https://github.com/user-attachments/assets/0db609ce-c2c1-4c95-8d76-02e0ecf7e803)
+
