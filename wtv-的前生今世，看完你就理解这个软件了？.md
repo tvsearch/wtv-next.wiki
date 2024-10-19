@@ -33,4 +33,15 @@
 
 在某一个阳光不怎么明媚的下午，突然想明白了一些问题。分组、节目名称、乱七八糟的名称，这句话连续想了几遍，迸发出一些思绪来。
 
-计算机语言里面有个伟大的发明，就是正则表达式。对其乱七八糟的字符串，正则表达式处理起来总是游刃有余。于是，**规则引擎**诞生了。规则引擎是这个行当里面一个伟大的进步，规则引擎的大体思路就是利用正则表达式，将乱七八糟的名称映射出真正的名称。以至于在后来，整个wtv的核心都在围绕规则引擎在进行。包括直播源分组、搜索直播源、EPG节目指南。
+计算机语言里面有个伟大的发明，就是正则表达式。对其乱七八糟的字符串，正则表达式处理起来总是游刃有余。于是，**规则引擎**诞生了。规则引擎是这个行当里面一个伟大的进步，规则引擎的大体思路就是利用正则表达式，将乱七八糟的名称映射出真正的名称。以至于在后来，整个wtv的核心都在围绕规则引擎在进行。包括直播源分组、搜索直播源、EPG节目指南、节目图标。
+
+## wtv后台截图
+
+![image](https://github.com/user-attachments/assets/76f1120d-30dd-4895-ae45-34689eb3af47)
+![image](https://github.com/user-attachments/assets/77c7e568-b8a2-4197-8a96-a91de72570ba)
+![image](https://github.com/user-attachments/assets/037499fc-156e-4a88-8389-4951c8c411aa)
+![image](https://github.com/user-attachments/assets/af207328-fefb-4b42-a248-8ce1f9496958)
+![image](https://github.com/user-attachments/assets/b3f3d0d2-b09c-448e-9618-51dd373dda40)
+
+## 配合DIYP效果
+
